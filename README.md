@@ -25,16 +25,22 @@ templedb cathedral import my-project.cathedral
 
 # Verify package integrity
 templedb cathedral verify my-project.cathedral
+
+# Import with a different slug
+templedb cathedral import my-project.cathedral --as new-project
+
+# Overwrite existing project
+templedb cathedral import my-project.cathedral --overwrite
 ```
 
-## Features (MVP)
+## Features (MVP) ✅
 
 - [x] Package format specification
-- [ ] Export engine (TempleDB → .cathedral)
-- [ ] Import engine (.cathedral → TempleDB)
-- [ ] Package validation
-- [ ] CLI integration
-- [ ] Round-trip testing
+- [x] Export engine (TempleDB → .cathedral)
+- [x] Import engine (.cathedral → TempleDB)
+- [x] Package validation
+- [x] CLI integration
+- [x] Round-trip testing
 
 ## Package Format
 
